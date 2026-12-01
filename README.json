@@ -21,7 +21,7 @@
                 "open_issues": 5,
                 "owner": "USArmyResearchLab",
                 "repo": "Dshell",
-                "stars": 5520,
+                "stars": 5519,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:36.219Z"
@@ -42,7 +42,7 @@
                 "open_issues": 161,
                 "owner": "latchset",
                 "repo": "clevis",
-                "stars": 1308,
+                "stars": 1309,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:36.219Z"
@@ -106,7 +106,7 @@
                 "open_issues": 3,
                 "owner": "censys",
                 "repo": "censys-python",
-                "stars": 470,
+                "stars": 471,
                 "topics": [
                   "api",
                   "attack-surface-management",
@@ -136,7 +136,7 @@
                 "open_issues": 69,
                 "owner": "oasis-open",
                 "repo": "cti-python-stix2",
-                "stars": 443,
+                "stars": 444,
                 "topics": [
                   "cti",
                   "cyber-threat-intelligence",
@@ -283,11 +283,11 @@
             "id": 131212638,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T20:28:17Z",
-            "open_issues": 1216,
+            "last_commit": "2026-12-01T09:21:08Z",
+            "open_issues": 1221,
             "owner": "gvisor",
             "repo": "gvisor",
-            "stars": 20159,
+            "stars": 20171,
             "topics": [
               "cncf",
               "containers",
@@ -313,11 +313,11 @@
             "id": 66474729,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:09:17Z",
-            "open_issues": 484,
+            "last_commit": "2026-11-30T15:02:16Z",
+            "open_issues": 492,
             "owner": "prowler-cloud",
             "repo": "prowler",
-            "stars": 15347,
+            "stars": 15361,
             "topics": [
               "aws",
               "azure",
@@ -359,7 +359,7 @@
             "open_issues": 298,
             "owner": "nccgroup",
             "repo": "ScoutSuite",
-            "stars": 7890,
+            "stars": 7892,
             "topics": [
               "auditing",
               "aws",
@@ -421,10 +421,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2024-05-11T17:48:07Z",
-            "open_issues": 105,
+            "open_issues": 106,
             "owner": "devsecops",
             "repo": "awesome-devsecops",
-            "stars": 5525,
+            "stars": 5527,
             "topics": [
               "devops",
               "devsecops",
@@ -467,11 +467,11 @@
             "id": 46140633,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-24T23:04:25Z",
-            "open_issues": 65,
+            "last_commit": "2026-11-30T17:58:31Z",
+            "open_issues": 63,
             "owner": "quay",
             "repo": "clair",
-            "stars": 11104,
+            "stars": 11105,
             "topics": [
               "clair",
               "containers",
@@ -525,7 +525,7 @@
                 "open_issues": 12,
                 "owner": "secfigo",
                 "repo": "Awesome-Fuzzing",
-                "stars": 5958,
+                "stars": 5960,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -559,7 +559,7 @@
                 "open_issues": 43,
                 "owner": "latchset",
                 "repo": "tang",
-                "stars": 769,
+                "stars": 770,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:36.219Z"
@@ -588,10 +588,10 @@
             "language": "Python",
             "license": "Artistic-2.0",
             "last_commit": "2026-06-01T14:15:45Z",
-            "open_issues": 40,
+            "open_issues": 41,
             "owner": "paralax",
             "repo": "awesome-honeypots",
-            "stars": 10698,
+            "stars": 10701,
             "topics": [
               "awesome",
               "awesome-list",
@@ -618,7 +618,7 @@
             "open_issues": 7,
             "owner": "thinkst",
             "repo": "canarytokens",
-            "stars": 2294,
+            "stars": 2298,
             "topics": []
           },
           "first_seen": "2026-08-28T06:17:36.219Z"
@@ -673,7 +673,7 @@
             "open_issues": 124,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9620,
+            "stars": 9624,
             "topics": [
               "awesome",
               "awesome-list",
@@ -703,7 +703,7 @@
             "open_issues": 23,
             "owner": "JPCERTCC",
             "repo": "LogonTracer",
-            "stars": 3310,
+            "stars": 3311,
             "topics": [
               "active-directory",
               "blueteam",
@@ -934,11 +934,11 @@
             "id": 104118612,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:31:45Z",
-            "open_issues": 45,
+            "last_commit": "2026-11-30T20:10:18Z",
+            "open_issues": 42,
             "owner": "jtesta",
             "repo": "ssh-audit",
-            "stars": 4352,
+            "stars": 4355,
             "topics": [
               "auditing",
               "security",
@@ -1175,7 +1175,7 @@
             "open_issues": 4,
             "owner": "NextronSystems",
             "repo": "APTSimulator",
-            "stars": 2796,
+            "stars": 2795,
             "topics": []
           },
           "first_seen": "2026-08-28T06:17:36.219Z"
@@ -1222,7 +1222,7 @@
             "open_issues": 7,
             "owner": "redhuntlabs",
             "repo": "RedHunt-OS",
-            "stars": 1323,
+            "stars": 1324,
             "topics": []
           },
           "first_seen": "2026-08-28T06:17:36.219Z"
@@ -1320,7 +1320,7 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-29T17:35:58Z",
-                "open_issues": 39,
+                "open_issues": 41,
                 "owner": "ossec",
                 "repo": "ossec-hids",
                 "stars": 5077,
@@ -1363,7 +1363,7 @@
                 "open_issues": 19,
                 "owner": "caesar0301",
                 "repo": "awesome-pcaptools",
-                "stars": 3447,
+                "stars": 3446,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:36.219Z"
@@ -1380,11 +1380,11 @@
                 "id": 27561102,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:14:27Z",
+                "last_commit": "2026-12-01T11:02:29Z",
                 "open_issues": 9,
                 "owner": "stamparm",
                 "repo": "maltrail",
-                "stars": 8672,
+                "stars": 8670,
                 "topics": [
                   "attack-detection",
                   "intrusion-detection",
@@ -1410,11 +1410,11 @@
                 "id": 4927517,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T02:41:56Z",
-                "open_issues": 41,
+                "last_commit": "2026-12-01T01:18:16Z",
+                "open_issues": 42,
                 "owner": "arkime",
                 "repo": "arkime",
-                "stars": 7599,
+                "stars": 7603,
                 "topics": [
                   "big-data",
                   "c",
@@ -1461,7 +1461,7 @@
                 "id": 932314,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T00:11:48Z",
+                "last_commit": "2026-11-30T15:13:14Z",
                 "open_issues": 0,
                 "owner": "tenzir",
                 "repo": "tenzir",
@@ -1498,11 +1498,11 @@
                 "id": 821147194,
                 "language": "Go",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T19:25:27Z",
+                "last_commit": "2026-11-30T21:08:36Z",
                 "open_issues": 25,
                 "owner": "activecm",
                 "repo": "rita",
-                "stars": 683,
+                "stars": 684,
                 "topics": [
                   "anomaly-detection",
                   "beacons",
@@ -1621,7 +1621,7 @@
                 "open_issues": 0,
                 "owner": "awesome-foss",
                 "repo": "awesome-sysadmin",
-                "stars": 35864,
+                "stars": 35867,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1649,10 +1649,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T22:55:53Z",
-                "open_issues": 500,
+                "open_issues": 504,
                 "owner": "osquery",
                 "repo": "osquery",
-                "stars": 23813,
+                "stars": 23818,
                 "topics": [
                   "hacktoberfest",
                   "intrusion-detection",
@@ -1686,7 +1686,7 @@
                 "open_issues": 80,
                 "owner": "0x4D31",
                 "repo": "awesome-threat-detection",
-                "stars": 4812,
+                "stars": 4813,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1715,7 +1715,7 @@
                 "open_issues": 189,
                 "owner": "google",
                 "repo": "grr",
-                "stars": 5117,
+                "stars": 5118,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:36.219Z"
@@ -1938,10 +1938,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-30T13:48:16Z",
-            "open_issues": 180,
+            "open_issues": 181,
             "owner": "hslatman",
             "repo": "awesome-threat-intelligence",
-            "stars": 10909,
+            "stars": 10913,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2208,7 +2208,7 @@
             "open_issues": 74,
             "owner": "google",
             "repo": "santa",
-            "stars": 4500,
+            "stars": 4499,
             "topics": [
               "allowlist",
               "authorization",
@@ -2316,7 +2316,7 @@
             "open_issues": 12,
             "owner": "hardentools",
             "repo": "hardentools",
-            "stars": 3108,
+            "stars": 3109,
             "topics": [
               "hardening",
               "security",
@@ -2435,7 +2435,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:40:57.710Z",
+    "last_updated": "2026-12-01T11:09:34.216Z",
     "original_repository_info": {
       "archived": false,
       "description": "网络安全 · 攻防对抗 · 蓝队清单，中文版",
@@ -2447,7 +2447,7 @@
       "open_issues": 0,
       "owner": "satan1a",
       "repo": "awesome-cybersecurity-blueteam-cn",
-      "stars": 980,
+      "stars": 982,
       "topics": [
         "attack-defense",
         "awesome",
